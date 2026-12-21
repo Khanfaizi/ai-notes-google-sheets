@@ -1,46 +1,49 @@
-# AI Notes Automation with Google Sheets
+# AI Document Summarizer Automation
 
-An AI-powered notes automation workflow built using n8n, OpenAI, and Google Sheets.
+An AI-powered document summarization workflow built using n8n, Google Drive, Google Docs, OpenAI, Wikipedia, and Google Sheets.
 
 ## Project Overview
 
-This project automates the processing of notes using AI and stores the generated results in Google Sheets for easy access and organization.
+This workflow automatically processes documents received through Google Drive, extracts their content, generates an AI-powered summary, and stores the result in Google Sheets.
 
 ## Workflow Architecture
 
-1. **Trigger** – Starts the workflow when new input is received.
-2. **Input Processing** – Receives and prepares the notes.
-3. **AI Processing** – Uses OpenAI to process and summarize the notes.
-4. **Google Sheets** – Stores the processed notes automatically.
+1. **Google Drive** – Triggers the workflow when a document is received.
+2. **Google Docs** – Retrieves the document content.
+3. **Generate Summary AI** – Uses an OpenAI Message Model to generate a summary.
+4. **Wikipedia Tool** – Provides an additional information source to the AI model.
+5. **Google Sheets** – Saves the generated summary by appending a new row.
 
 ## Technologies Used
 
 - n8n
+- Google Drive
+- Google Docs
 - OpenAI API
+- Wikipedia Tool
 - Google Sheets
-- Google Sheets API
 - AI Integration
 - Workflow Automation
 
 ## Key Features
 
-- AI-powered notes processing
-- Automated data handling
-- Google Sheets integration
-- Organized storage of processed notes
-- Reduced manual work
+- Automated document processing
+- AI-powered document summarization
+- Google Drive integration
+- Wikipedia tool integration
+- Automatic summary storage in Google Sheets
 
 ## Workflow Screenshot
 
-_Add your n8n workflow screenshot here._
+![AI Document Summarizer Workflow](ai-notes-workflow.png)
 
 ## Workflow Export
 
-_A sanitized n8n workflow JSON export can be added here._
+A sanitized n8n workflow JSON export is included in this repository.
 
 ## Project Status
 
-Built as a practical AI automation project using n8n and Google Sheets.
+Built as a practical AI automation project using n8n and multiple integrations.
 
 ## Security
 

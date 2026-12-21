@@ -35,7 +35,7 @@ This workflow automatically processes documents received through Google Drive, e
 
 ## Workflow Screenshot
 
-![AI Document Summarizer Workflow](ai-notes-workflow.png)
+![AI Document Summarizer Workflow](ai-notes-workflow.png.png)
 
 ## Workflow Export
 
